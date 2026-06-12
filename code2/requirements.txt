@@ -1,0 +1,7 @@
+streamlit>=1.32,<2
+python-dotenv>=1.0,<2
+pandas>=2.0,<3
+openai>=1.34,<2
+requests>=2.31,<3
+supabase>=2.4,<3
+fpdf2>=2.7,<3
